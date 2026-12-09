@@ -1,0 +1,42 @@
+{
+  "deviation": [
+    3,
+    2
+  ],
+  "dedicated_cost": [
+    3,
+    4
+  ],
+  "flex_cost": 5,
+  "max_dedicated": [
+    3,
+    2
+  ],
+  "max_flex": 5,
+  "scenarios": {
+    "base": {
+      "gamma": 1
+    },
+    "nominal": {
+      "gamma": 0
+    },
+    "mid": {
+      "gamma": 1.5
+    },
+    "box": {
+      "gamma": 2
+    },
+    "higher_flex_cost": {
+      "gamma": 1,
+      "flex_cost": 8
+    },
+    "infeasible": {
+      "gamma": 2,
+      "max_dedicated": [
+        1,
+        1
+      ],
+      "max_flex": 1
+    }
+  }
+}

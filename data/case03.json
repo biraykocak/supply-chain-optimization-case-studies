@@ -1,0 +1,1 @@
+{"inbound_costs":[[2,4],[4,1]],"outbound_costs":[[2,5],[6,2]],"supply":[30,30],"demand":[25,35],"hub_caps":[40,35],"baseline":[30,0,0,30,25,5,0,30],"scenarios":{"base":{},"hub_disruption":{"hub_caps":[40,25]},"workshop":{"hub_caps":[40,30]},"infeasible":{"hub_caps":[20,35]}}}

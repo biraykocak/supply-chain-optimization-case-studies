@@ -1,0 +1,1 @@
+{"costs":[8,10,9],"capacities":[60,70,50],"defect_percent":[5,1,2],"demand":100,"quality_limit_percent":3,"fee":15,"baseline":[30,70,0,0],"scenarios":{"base":{},"strict_quality":{"quality_limit_percent":2},"higher_fee":{"fee":30},"infeasible":{"quality_limit_percent":0.5}}}

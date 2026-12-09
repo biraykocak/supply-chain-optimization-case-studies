@@ -1,0 +1,35 @@
+{
+  "demand": 10,
+  "cost": [
+    4,
+    6,
+    9
+  ],
+  "emissions": [
+    8,
+    3,
+    1
+  ],
+  "capacity": [
+    10,
+    6,
+    4
+  ],
+  "scenarios": {
+    "base": {
+      "cap": 50
+    },
+    "tight": {
+      "cap": 40
+    },
+    "minimum": {
+      "cap": 22
+    },
+    "unconstrained": {
+      "cap": 80
+    },
+    "infeasible": {
+      "cap": 21
+    }
+  }
+}

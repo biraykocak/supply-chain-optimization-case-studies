@@ -1,0 +1,1 @@
+{"costs":[[4,8,5],[7,3,6]],"supply":[40,35],"demand":[20,30,25],"baseline":[20,20,0,0,10,25],"scenarios":{"base":{},"lane_limit":{"lane_cap":10},"growth":{"supply":[45,40],"demand":[20,30,35]},"shortage":{"supply":[40,34]}}}

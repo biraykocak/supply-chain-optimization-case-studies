@@ -1,0 +1,55 @@
+{
+  "demand": [
+    6,
+    5
+  ],
+  "make_cost": [
+    4,
+    6
+  ],
+  "buy_cost": [
+    10,
+    11
+  ],
+  "setup": [
+    12,
+    9
+  ],
+  "hours": [
+    2,
+    3
+  ],
+  "capacity": 16,
+  "make_cap": [
+    6,
+    5
+  ],
+  "buy_cap": [
+    6,
+    5
+  ],
+  "scenarios": {
+    "base": {},
+    "supplier_limit": {
+      "buy_cap": [
+        6,
+        2
+      ]
+    },
+    "extra_capacity": {
+      "capacity": 20
+    },
+    "infeasible": {
+      "buy_cap": [
+        0,
+        0
+      ]
+    },
+    "setup_change": {
+      "setup": [
+        30,
+        9
+      ]
+    }
+  }
+}

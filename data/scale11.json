@@ -1,0 +1,30 @@
+{
+  "deviation": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "dedicated_cost": [
+    3,
+    4,
+    4,
+    5
+  ],
+  "flex_cost": 6,
+  "max_dedicated": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "max_flex": 14,
+  "gammas": [
+    0,
+    1,
+    1.5,
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,6 @@
+scenario,machining_hours,assembly_hours,demand_B_lots,extra_capacity_cost_usd
+base,120,80,35,0
+machining_overtime,132,80,35,144
+assembly_overtime,120,92,35,144
+demand_limit,120,80,15,0
+workshop,128,80,35,96

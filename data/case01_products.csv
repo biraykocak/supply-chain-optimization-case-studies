@@ -1,0 +1,3 @@
+product,contribution_usd_per_lot,machining_hours_per_lot,assembly_hours_per_lot,max_weekly_demand_lots
+A,45,2,2,45
+B,60,3,1,35

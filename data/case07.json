@@ -1,0 +1,1 @@
+{"demand":[4,3,5],"capacity":[8,7,6],"fixed":[20,17,13],"costs":[[2,4,7],[5,2,3],[6,5,1]],"available":[1,1,1],"scenarios":{"base":{},"site_unavailable":{"available":[1,1,0]},"demand_growth":{"demand":[4,3,7]},"infeasible":{"available":[0,0,1]},"site_fee_change":{"fixed":[20,17,25]}}}

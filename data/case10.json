@@ -1,0 +1,39 @@
+{
+  "demand": 10,
+  "regular_capacity": [
+    10,
+    7,
+    2
+  ],
+  "probability": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "regular_cost": 2,
+  "reserve_fee": 2,
+  "reserve_use": 4,
+  "spot_cost": 10,
+  "max_reserve": 8,
+  "spot_capacity": 10,
+  "scenarios": {
+    "base": {},
+    "higher_fee": {
+      "reserve_fee": 4
+    },
+    "higher_risk": {
+      "probability": [
+        0.3,
+        0.3,
+        0.4
+      ]
+    },
+    "limited_spot": {
+      "spot_capacity": 2
+    },
+    "infeasible": {
+      "spot_capacity": 1,
+      "max_reserve": 6
+    }
+  }
+}

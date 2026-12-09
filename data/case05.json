@@ -1,0 +1,57 @@
+{
+  "demand": [
+    4,
+    9,
+    5,
+    8
+  ],
+  "regular_cap": [
+    7,
+    7,
+    7,
+    7
+  ],
+  "overtime_cap": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "initial": 1,
+  "terminal": 1,
+  "max_inventory": 4,
+  "costs": [
+    6,
+    10,
+    1
+  ],
+  "scenarios": {
+    "base": {},
+    "peak_growth": {
+      "demand": [
+        4,
+        11,
+        5,
+        8
+      ]
+    },
+    "infeasible": {
+      "demand": [
+        4,
+        15,
+        5,
+        8
+      ]
+    },
+    "higher_holding": {
+      "costs": [
+        6,
+        10,
+        5
+      ]
+    },
+    "storage_limit": {
+      "max_inventory": 1
+    }
+  }
+}

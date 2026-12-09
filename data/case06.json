@@ -1,0 +1,1 @@
+{"coverage":[[1,0,0,1],[1,1,0,0],[0,1,1,0],[0,0,1,1]],"demand":[4,7,6,3],"costs":[90,100,80,110],"max_starts":[8,8,8,8],"scenarios":{"base":{},"absence":{"max_starts":[8,2,8,8]},"growth":{"demand":[4,8,7,3]},"infeasible":{"max_starts":[3,3,8,8]},"wage_change":{"costs":[90,130,80,110]}}}
