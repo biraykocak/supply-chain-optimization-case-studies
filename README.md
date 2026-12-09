@@ -2,11 +2,11 @@
 
 Companion to *Supply Chain Optimization: Decision-Making Through Case Studies: 12 Applied Business Cases in Mathematical Modeling and Supply Chain Planning*, Biray Koçak.
 
-Release candidate RC13. Public release requires author approval. All data are synthetic teaching data, not records of actual firms. The core cases can be completed from the book without downloading these files. **This is a reader practice package, not a secure assessment package:** the workbook contains preloaded reference decisions, and the guide and scripts expose worked results. Do not distribute it as a blind student assessment.
+First Edition reader companion (v1.0.1, documentation-only update to v1.0.0). All data are synthetic teaching data, not records of actual firms. The core cases can be completed from the book without downloading these files. **This is a reader practice package, not a secure assessment package:** the workbook contains preloaded reference decisions, and the guide and scripts expose worked results. Do not distribute it as a blind student assessment.
 
 ## Excel laboratory
 
-1. Extract the entire ZIP archive (or use GitHub Code → Download ZIP once published).
+1. Extract the entire ZIP archive (or use GitHub Code → Download ZIP).
 2. Keep `Excel_Labs.xlsx` unchanged as your reference copy; make a working copy for each exercise.
 3. Open the workbook in desktop Microsoft Excel. Enable the Solver add-in and follow `Solver_Guide.md` to configure each model. Solver settings are not preinstalled. Use Simplex LP with the indicated integer restrictions and zero integer optimality tolerance where available.
 4. D4 is the objective, D7 onward the decision cells, B/C the bounds, E the objective coefficients, F the integrality flags. The guide specifies each case's actual ranges and constraint rows. The workbook is the standardized matrix layout, not the alternative hand-built layout shown in the book.
@@ -38,4 +38,4 @@ python -m venv .venv
 
 ## Distribution
 
-See `LICENSE.md` for educational-use terms, effective when the author publicly releases the repository. The paid book, its cover and manuscript are not included or licensed. No public repository address is established by this candidate.
+See `LICENSE.md` for educational-use terms. The paid book, its cover and manuscript are not included or licensed. The public repository is https://github.com/biraykocak/supply-chain-optimization-case-studies. The verified first-edition baseline remains available at https://github.com/biraykocak/supply-chain-optimization-case-studies/tree/v1.0.0. This documentation update does not change the workbook, Python examples, datasets or license.
