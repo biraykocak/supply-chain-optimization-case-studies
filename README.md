@@ -14,6 +14,7 @@ This book presents twelve applied business cases connecting mathematical modelin
 
 - [Paperback — Supply Chain Optimization: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HVZ1XV9R)
 - [Hardcover — Supply Chain Optimization: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HW1QFVS8)
+- [Kindle eBook — Supply Chain Optimization: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HW196C7T)
 
 First Edition reader companion (v1.0.1, documentation-only update to v1.0.0). All data are synthetic teaching data, not records of actual firms. The core cases can be completed from the book without downloading these files. **This is a reader practice package, not a secure assessment package:** the workbook contains preloaded reference decisions, and the guide and scripts expose worked results. Do not distribute it as a blind student assessment.
 
