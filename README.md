@@ -2,6 +2,19 @@
 
 Companion to *Supply Chain Optimization: Decision-Making Through Case Studies: 12 Applied Business Cases in Mathematical Modeling and Supply Chain Planning*, Biray Koçak.
 
+## About the book
+
+**Supply Chain Optimization: Decision-Making Through Case Studies**  
+*12 Applied Business Cases in Mathematical Modeling and Supply Chain Planning*  
+**Author:** Biray Koçak (2026)
+
+This book presents twelve applied business cases connecting mathematical modeling, supply chain planning, and managerial decision-making. Designed for university students, instructors, and professionals in logistics, supply chain management, and operations management, it explores optimization problems through business scenarios, analytical models, Excel Solver, and Python examples.
+
+### Available editions on Amazon
+
+- [Paperback — Supply Chain Optimization: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HVZ1XV9R)
+- [Hardcover — Supply Chain Optimization: Decision-Making Through Case Studies](https://www.amazon.com/dp/B0HW1QFVS8)
+
 First Edition reader companion (v1.0.1, documentation-only update to v1.0.0). All data are synthetic teaching data, not records of actual firms. The core cases can be completed from the book without downloading these files. **This is a reader practice package, not a secure assessment package:** the workbook contains preloaded reference decisions, and the guide and scripts expose worked results. Do not distribute it as a blind student assessment.
 
 ## Excel laboratory
